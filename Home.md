@@ -3,7 +3,10 @@ Relevant excerpts from the DOW of the project. D3.1 `CLARIN Human Interface Guid
 
 T 3.3 Usability and Website
 =======
-The CLARIN research infrastructure targets researchers in the Social Sciences and Humanities as its primary audience, and provides access to services and resources. Some resources and services are already available for the use by scholars. The resources and services are distributed among CLARIN centres, access is provided through the CLARIN infrastructure. To increase the usability and create a better user experience while accessing the infrastructure, this task is subdivided into three subtasks: (1) Unified User Experience and Human interface Guidelines and Library (2) Language Resource Portal Integration (3) Usability Testing and Guided Tour.
+The CLARIN research infrastructure targets researchers in the Social Sciences and Humanities as its primary audience, and provides access to services and resources. Some resources and services are already available for the use by scholars. The resources and services are distributed among CLARIN centres, access is provided through the CLARIN infrastructure. To increase the usability and create a better user experience while accessing the infrastructure, this task is subdivided into three subtasks: 
+  1. Unified User Experience and Human interface Guidelines and Library 
+  2. Language Resource Portal Integration 
+  3. Usability Testing and Guided Tour.
 
 Subtask T 3.3.1 – Unified User Experience: Human Interface Guideline and Library [CUNI]
 -------
