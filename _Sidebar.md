@@ -1,0 +1,1 @@
+[CLARIN-PLUS D3.1 Human Interface Guidelines](https://office.clarin.eu/v/CE-2016-0794-CLARINPLUS-D3_1.pdf)
